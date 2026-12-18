@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>js-dos digger 8.xx</title>
+    <title>llama2.c DOS Demo</title>
 
     <style>
         html, body {
@@ -15,11 +15,9 @@
         }
     </style>
 
-    <!-- js-dos style sheet -->
-    <link rel="stylesheet" href="https://v8.js-dos.com/latest/js-dos.css">
-
-    <!-- js-dos -->
-    <script src="https://v8.js-dos.com/latest/js-dos.js"></script>
+    <!-- Pin js-dos to the version used to build demo_v8.jsdos. -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/js-dos@8.3.3/dist/js-dos.css">
+    <script src="https://cdn.jsdelivr.net/npm/js-dos@8.3.3/dist/js-dos.js"></script>
 </head>
 <body>
 
@@ -28,8 +26,9 @@
     <script>
         const props = Dos(document.getElementById("dos"), {
             url: "demo_v8.jsdos",
+            pathPrefix: "https://cdn.jsdelivr.net/npm/js-dos@8.3.3/dist/emulators/",
         });
-		props.setAutoStart(true);
+        props.setAutoStart(true);
     </script>
 </body>
 </html>
